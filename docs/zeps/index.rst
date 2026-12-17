@@ -1,0 +1,69 @@
+.. _zeps:
+
+=================================
+Zarr Enhancement Proposals (ZEPs)
+=================================
+
+A ZEP (Zarr Enhancement Proposal) is a design document that records a larger,
+impactful change to the Zarr specification: the problem it solves, the proposed
+design, its impact on users and implementations, the alternatives that were
+considered, and the decision that was taken.
+
+This page lists the specification ZEPs. ZEP 0, which defines the ZEP process and
+the acceptance rules, as well as process and informational ZEPs, are published at
+`zarr.dev/zeps <https://zarr.dev/zeps>`_.
+
+.. _zeps-process:
+
+Proposing a specification ZEP
+=============================
+
+A specification ZEP is proposed in a **single pull request** to the
+`zarr-specs <https://github.com/zarr-developers/zarr-specs>`_ repository. The
+pull request contains both the ZEP document and the changes to the specification
+that the ZEP proposes, so that the change and the record of the decision are
+reviewed and merged together.
+
+Small, uncontroversial changes to the specification (clarifications, fixes,
+editorial changes) do not need a ZEP and can be proposed as a regular pull
+request.
+
+1. **Gauge interest.** Before writing a ZEP, discuss the idea with the community,
+   e.g. in an issue in this repository, on `Zulip <https://ossci.zulipchat.com/>`_
+   or in a Zarr community meeting.
+
+2. **Claim a number.** ZEP numbers are shared between this repository and the
+   `ZEPs repository <https://github.com/zarr-developers/zeps>`_. Use the next number
+   that is not used by a published ZEP or an open pull request in either
+   repository.
+
+3. **Write the ZEP.** Copy the :doc:`template <template>` to
+   ``docs/zeps/zepNNNN.md``, fill in all sections, and add the ZEP to the table
+   and the table of contents on this page with status *Draft*.
+
+4. **Change the specification.** Make the specification changes the ZEP proposes
+   in the same pull request, including a change log entry where applicable.
+
+5. **Discuss.** The pull request is the canonical place for discussion. Link it
+   in the ``Discussion`` header of the ZEP. Implementations prototyping the change
+   should be linked from the *Implementation* section.
+
+6. **Decide.** A specification ZEP is accepted according to the rules in
+   `ZEP 0 <https://zarr.dev/zeps/active/ZEP0000/>`_.
+
+   - If the ZEP is **accepted**, set its status to *Accepted*, add a
+     ``Resolution`` header linking to the decision, and merge the pull request.
+   - If the ZEP is **rejected** or **withdrawn**, remove the specification
+     changes from the pull request, set the status accordingly, add a
+     ``Resolution`` header, and merge the ZEP document on its own, so that the
+     decision and its rationale stay on record.
+
+ZEPs are not edited after acceptance except for editorial fixes and status
+changes (e.g. *Superseded*). Later changes to the same part of the
+specification are made by a new ZEP or a regular pull request, as appropriate.
+
+.. toctree::
+   :hidden:
+   :maxdepth: 1
+
+   template

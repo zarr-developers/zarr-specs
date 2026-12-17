@@ -31,6 +31,7 @@ extensions = [
   'sphinx.ext.todo',
   'sphinxcontrib.mermaid',
   'sphinx_reredirects',
+  'myst_parser',
 ]
 
 # Display todos by setting to True
