@@ -9,9 +9,10 @@ impactful change to the Zarr specification: the problem it solves, the proposed
 design, its impact on users and implementations, the alternatives that were
 considered, and the decision that was taken.
 
-This page lists the specification ZEPs. ZEP 0, which defines the ZEP process and
-the acceptance rules, and all process and informational ZEPs are published on the
-`Process ZEPs <https://zarr.dev/zeps>`_ site.
+Specification ZEPs are published here, together with the specification. ZEP 0,
+which defines the ZEP process and the acceptance rules, and the other process and
+informational ZEPs are published on the `Process ZEPs <https://zarr.dev/zeps>`_
+site and are linked below.
 
 .. list-table::
    :header-rows: 1
@@ -21,6 +22,10 @@ the acceptance rules, and all process and informational ZEPs are published on th
      - Title
      - Status
      - Type
+   * - `0 <https://zarr.dev/zeps/active/ZEP0000.html>`__
+     - `Purpose and process <https://zarr.dev/zeps/active/ZEP0000.html>`__
+     - Active
+     - Process
    * - :doc:`1 <zep0001>`
      - :doc:`Zarr specification version 3 <zep0001>`
      - Accepted
@@ -29,6 +34,10 @@ the acceptance rules, and all process and informational ZEPs are published on th
      - :doc:`Sharding codec <zep0002>`
      - Accepted
      - Specification
+   * - `11 <https://zarr.dev/zeps/active/ZEP0011.html>`__
+     - `Updates to Zarr Project Governance <https://zarr.dev/zeps/active/ZEP0011.html>`__
+     - Active
+     - Process
 
 .. _zeps-process:
 
@@ -66,7 +75,7 @@ request.
    should be linked from the *Implementation* section.
 
 6. **Decide.** A specification ZEP is accepted according to the rules in
-   `ZEP 0 <https://zarr.dev/zeps/active/ZEP0000/>`_.
+   `ZEP 0 <https://zarr.dev/zeps/active/ZEP0000.html>`_.
 
    - If the ZEP is **accepted**, set its status to *Accepted*, add a
      ``Resolution`` header linking to the decision, and merge the pull request.
