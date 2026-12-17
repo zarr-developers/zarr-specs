@@ -13,6 +13,23 @@ This page lists the specification ZEPs. ZEP 0, which defines the ZEP process and
 the acceptance rules, as well as process and informational ZEPs, are published at
 `zarr.dev/zeps <https://zarr.dev/zeps>`_.
 
+.. list-table::
+   :header-rows: 1
+   :widths: 10 60 15 15
+
+   * - ZEP
+     - Title
+     - Status
+     - Type
+   * - :doc:`1 <zep0001>`
+     - :doc:`Zarr specification version 3 <zep0001>`
+     - Accepted
+     - Specification
+   * - :doc:`2 <zep0002>`
+     - :doc:`Sharding codec <zep0002>`
+     - Accepted
+     - Specification
+
 .. _zeps-process:
 
 Proposing a specification ZEP
@@ -66,4 +83,6 @@ specification are made by a new ZEP or a regular pull request, as appropriate.
    :hidden:
    :maxdepth: 1
 
+   zep0001
+   zep0002
    template
