@@ -10,8 +10,8 @@ design, its impact on users and implementations, the alternatives that were
 considered, and the decision that was taken.
 
 This page lists the specification ZEPs. ZEP 0, which defines the ZEP process and
-the acceptance rules, as well as process and informational ZEPs, are published at
-`zarr.dev/zeps <https://zarr.dev/zeps>`_.
+the acceptance rules, and all process and informational ZEPs are published on the
+`Process ZEPs <https://zarr.dev/zeps>`_ site.
 
 .. list-table::
    :header-rows: 1
