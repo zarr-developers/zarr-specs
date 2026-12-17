@@ -1,4 +1,4 @@
-# ZEP NNNN — Title
+# ZEP NNNN — Template
 
 Copy this file to `docs/zeps/zepNNNN.md`, where `NNNN` is the four-digit ZEP
 number, and replace the placeholder text in every section. See
