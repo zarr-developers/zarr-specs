@@ -10,9 +10,9 @@ design, its impact on users and implementations, the alternatives that were
 considered, and the decision that was taken.
 
 Specification ZEPs are published here, together with the specification. ZEP 0,
-which defines the ZEP process and the acceptance rules, and the other process and
-informational ZEPs are published on the `Process ZEPs <https://zarr.dev/zeps>`_
-site and are linked below.
+which defines the ZEP process, and the other process and informational ZEPs are
+published on the `Process ZEPs <https://zarr.dev/zeps>`_ site and are linked
+below.
 
 .. list-table::
    :header-rows: 1
@@ -74,8 +74,13 @@ request.
    in the ``Discussion`` header of the ZEP. Implementations prototyping the change
    should be linked from the *Implementation* section.
 
-6. **Decide.** A specification ZEP is accepted according to the rules in
-   `ZEP 0 <https://zarr.dev/zeps/active/ZEP0000.html>`_.
+6. **Decide.** Specification ZEPs are decided by the
+   `Zarr Format Working Group (ZFWG)
+   <https://github.com/zarr-developers/governance/tree/main/affiliated-projects/zarr-format-working-group>`_,
+   following the *Specification Decisions* procedure in its charter: Members
+   approve or object on the pull request, and it is merged once the approval
+   criteria there are met. The change becomes part of a published version of the
+   specification with the next specification release.
 
    - If the ZEP is **accepted**, set its status to *Accepted*, add a
      ``Resolution`` header linking to the decision, and merge the pull request.
