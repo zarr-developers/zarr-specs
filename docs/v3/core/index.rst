@@ -693,7 +693,8 @@ binary values are laid out in C contiguous order::
     }
 
 The following example illustrates an array with the same shape and chunking as
-above, but using a (currently made up) extension data type::
+above, but using a hypothetical nullable extension data type. In this example,
+that data type permits JSON ``null`` as a fill value::
 
     {
         "zarr_format": 3,
@@ -723,7 +724,7 @@ above, but using a (currently made up) extension data type::
                 "endian": "big"
             }
         }],
-        "fill_value": null,
+        "fill_value": null
     }
 
 .. note::
