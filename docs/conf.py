@@ -31,7 +31,6 @@ extensions = [
   'sphinx.ext.todo',
   'sphinxcontrib.mermaid',
   'sphinx_reredirects',
-  'myst_parser',
 ]
 
 # Display todos by setting to True
@@ -102,4 +101,9 @@ redirects = {
     "v3/data-types.rst": "data-types/index.html",
     "v3/array-storage-transformers.rst": "storage-transformers/index.html",
     "v3/stores.rst": "stores/index.html",
+    # The specification ZEPs are published on the ZEPs website.
+    "zeps/index": "https://zarr.dev/zeps/",
+    "zeps/zep0001": "https://zarr.dev/zeps/accepted/ZEP0001",
+    "zeps/zep0002": "https://zarr.dev/zeps/accepted/ZEP0002",
+    "zeps/template": "https://github.com/zarr-developers/zarr-specs/blob/main/zeps/template.md",
 }
