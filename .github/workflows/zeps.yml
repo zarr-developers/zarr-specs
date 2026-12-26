@@ -1,0 +1,31 @@
+name: ZEPs website
+
+# The specification ZEPs in zeps/ are published on https://zarr.dev/zeps/, which
+# is built from the zarr-developers/zeps repository. When a ZEP changes on main,
+# ask that repository to rebuild the website.
+#
+# Needs the secret ZEPS_DISPATCH_TOKEN: a fine-grained token (or GitHub App
+# token) with "Contents: read and write" on zarr-developers/zeps. Without it,
+# the website still picks up the change with its daily rebuild.
+
+on:
+  push:
+    branches: [main]
+    paths: [zeps/**]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger a rebuild of zarr.dev/zeps
+        env:
+          GH_TOKEN: ${{ secrets.ZEPS_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::warning::ZEPS_DISPATCH_TOKEN is not set; zarr.dev/zeps updates with its daily rebuild."
+            exit 0
+          fi
+          gh api repos/zarr-developers/zeps/dispatches -f event_type=zarr-specs-zeps

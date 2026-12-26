@@ -2,4 +2,3 @@ sphinx
 pydata-sphinx-theme
 sphinxcontrib-mermaid
 sphinx-reredirects
-myst-parser

@@ -1,8 +1,13 @@
+---
+description: One sentence about what this ZEP proposes.
+---
+
 # ZEP NNNN — Template
 
-Copy this file to `docs/zeps/zepNNNN.md`, where `NNNN` is the four-digit ZEP
-number, and replace the placeholder text in every section. See
-{ref}`zeps-process` for how to submit and discuss a ZEP.
+<!-- Copy this file to `zeps/ZEPNNNN.md`, where `NNNN` is the four-digit ZEP
+number, rename the title to "ZEP N — <title>", and replace the placeholder text
+in every section. See README.md in this folder for how to submit and discuss a
+ZEP. -->
 
 Authors:
 
