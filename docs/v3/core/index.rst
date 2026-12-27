@@ -353,7 +353,7 @@ terminology for a use case of reading from an array:
 
 *Extension point*
 
-    A field in a `metadata document`_ that can be extended to allow values
+    A member of a `metadata document`_ that can be extended to allow values
     not defined in this specification.
     See :ref:`extension points <extensions_section>` below.
 
@@ -561,7 +561,7 @@ mandatory names:
 
     .. note::
 
-       The ``fill_value`` metadata field is required, but Zarr implementations
+       The ``fill_value`` metadata member is required, but Zarr implementations
        may provide an interface for creating a new array with which users can
        leave the fill value unspecified, in which case a default fill value for
        the data type will be chosen.  However, the default fill value that is
@@ -586,7 +586,7 @@ mandatory names:
        a ``name`` and optional ``configuration`` to an
        :ref:`extension-definition`.
        If backwards compatibility with Zarr v3.0 is required, implementations
-       must not use the ``must_understand`` field or the short-hand name form
+       must not use the ``must_understand`` member or the short-hand name form
        of an :ref:`extension-definition` in ``codecs``.
 
 Optional
@@ -797,10 +797,10 @@ For example, the JSON document below defines a group::
 Additional fields
 =================
 
-The handling of fields not defined in this document is specified in the
+The handling of members not defined in this document is specified in the
 :ref:`extension definition <extension-definition-must-understand>`.
 
-For historical reasons, group metadata documents may contain an additional field named
+For historical reasons, group metadata documents may contain an additional member named
 ``consolidated_metadata`` that deviates from the :ref:`extension definition <extension-definition>`.
 If present, its value MUST be a JSON object with the following structure::
 
@@ -941,7 +941,7 @@ Chunk encoding
 ==============
 
 Chunks are encoded into a binary representation for storage in a store_, using
-the chain of codecs_ specified by the ``codecs`` metadata field.
+the chain of codecs_ specified by the ``codecs`` metadata member.
 
 Codecs
 ------
@@ -1568,12 +1568,12 @@ objects with just a `name` key.
 `must_understand`
 ^^^^^^^^^^^^^^^^^
 
-An extension object is interpreted to have an implicit field `must_understand` set to
+An extension object is interpreted to have an implicit member `must_understand` set to
 `True`, unless otherwise stated. An extension object MAY explicitly set `must_understand=False` if
 implementations can ignore its presence.
 
 An implementation MUST fail to open Zarr groups or arrays if any
-metadata fields are present which (a) the
+metadata members are present which (a) the
 implementation does not recognize and (b) are not explicitly
 set to ``"must_understand": false``.
 
@@ -1588,7 +1588,7 @@ of the explicit use of :ref:`extension-points`.
 Extension naming
 ----------------
 
-The `name` field of an extension is an identifier that has been registered
+The `name` member of an extension is an identifier that has been registered
 prior to release in any implementation within the `zarr-extensions`_ Github
 repository, where extensions and their specification are listed. The Zarr
 Steering Council or by delegation a maintainer team reserves the right to
