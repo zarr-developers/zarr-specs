@@ -66,6 +66,18 @@ dimension.
       - (2, 10, 8)
       - The grid does overhang the edge of the array on the 3rd dimension.
 
+For the array in the example above, the ``chunk_grid`` member of the array
+metadata has this value:
+
+.. code-block:: json
+
+   {
+     "name": "regular",
+     "configuration": {
+       "chunk_shape": [5, 20, 400]
+     }
+   }
+
 An element of an array with coordinates (`c`, `b`, `a`, ...) will
 occur within the chunk at grid index (`c` // `dz`, `b` // `dy`, `a` //
 `dx`, ...), where "//" is the floor division operator. The element
