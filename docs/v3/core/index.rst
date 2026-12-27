@@ -545,6 +545,7 @@ mandatory names:
 
     ``chunk_key_encoding`` is an :ref:`extension point<extensions_section>`
     and MUST conform to the :ref:`extension-definition`.
+    See :ref:`chunk-key-encoding-list` for the core encodings.
 
 .. _array-metadata-fill-value:
 
